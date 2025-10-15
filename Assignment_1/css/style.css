@@ -1,0 +1,83 @@
+li {
+    list-style-type: circle;
+}
+
+li {  /* This works due to source order */
+    list-style-type: square
+}
+
+#price {
+    color: #8B0000;
+    font-weight: bold;
+}
+
+.first-paragraph {
+    font-style: italic;
+}
+
+td img {
+  border: solid blue; 
+}
+
+td img:hover {
+  border-color: red;
+}
+
+h1 + h2 {
+  letter-spacing: 5px;
+}
+
+td[colspan="2"] > p {
+  font-size: small;
+}
+
+p + p {
+    color: blue; 
+} 
+
+body {
+    background-image: url(../images/books.jpg); 
+    background-repeat: repeat-y
+}
+
+p {  /* this is less important than p + p and class-specified style*/
+    color: black;
+    font-style: normal;  
+}
+
+.specificity { /* this is more important than p + p hierarchy */
+    color: blueviolet; 
+    font-style: italic;
+}
+
+#fourth-paragraph {
+    color: brown;
+    line-height: 5;
+}
+
+#fifth-paragraph {
+    color: brown;
+    line-height: 5;
+}
+
+p.specificity {
+  color: orange;
+}
+
+p.specificity { /* overrides inline styles */
+  color: orange !important;
+}  
+/* 
+1. Browser default styles
+
+2. External or internal stylesheet rules (element selectors first)
+
+3. Class / pseudo-class selectors
+
+4. ID selectors
+
+5. Inline styles (style="...")
+
+6. !important rules
+
+7. Inline !important rules (highest) */
